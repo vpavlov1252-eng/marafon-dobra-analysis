@@ -19,3 +19,6 @@ data/processed/*.csv
 # Прочее
 .env
 *.log
+
+# Исключение для заглушек папок
+!data/**/.gitkeep
