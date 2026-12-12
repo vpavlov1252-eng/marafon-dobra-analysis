@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Данные (не коммитим)
+data/raw/*.csv
+data/processed/*.csv
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Прочее
+.env
+*.log
